@@ -1,0 +1,145 @@
+/* 🎨 CourseDetails.css - Stylish and Responsive Design */
+
+/* 🔹 Global Styles */
+.course-details {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.15);
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  /* 🔹 Title */
+  .course-details h2 {
+    text-align: center;
+    color: #2b6cb0;
+    font-size: 26px;
+    margin-bottom: 10px;
+  }
+  
+  /* 🔹 Description */
+  .course-details p {
+    text-align: center;
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 20px;
+  }
+  
+  /* 🔹 Course Meta Information */
+  .course-meta {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border-left: 5px solid #2b6cb0;
+  }
+  
+  .course-meta p {
+    font-size: 15px;
+    margin: 5px 0;
+    font-weight: 500;
+  }
+  
+  /* 🔹 Buttons */
+  button {
+    display: inline-block;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.3s;
+  }
+  
+  .enroll-btn {
+    background: #28a745;
+    color: white;
+  }
+  
+  .enroll-btn:hover {
+    background: #218838;
+  }
+  
+  .delete-btn {
+    background: #dc3545;
+    color: white;
+  }
+  
+  .delete-btn:hover {
+    background: #c82333;
+  }
+  
+  .upload-label {
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #2b6cb0;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  
+  .upload-label input {
+    display: none;
+  }
+  
+  /* 🔹 Teacher Options */
+  .teacher-options {
+    margin-top: 20px;
+    padding: 10px;
+    background: #f8f9fa;
+    border-radius: 8px;
+  }
+  
+  .teacher-options button {
+    margin: 5px;
+  }
+  
+  /* 🔹 Announcements, Assignments, and Files */
+  h3 {
+    color: #2b6cb0;
+    font-size: 18px;
+    margin-top: 20px;
+  }
+  
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  ul li {
+    background: #f1f1f1;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 6px;
+    font-size: 14px;
+  }
+  
+  ul li a {
+    text-decoration: none;
+    color: #2b6cb0;
+    font-weight: bold;
+  }
+  
+  /* 🔹 Responsive Design */
+  @media (max-width: 768px) {
+    .course-details {
+      width: 90%;
+      padding: 15px;
+    }
+  
+    .course-meta {
+      font-size: 14px;
+    }
+  
+    button {
+      width: 100%;
+      text-align: center;
+    }
+  }
+  

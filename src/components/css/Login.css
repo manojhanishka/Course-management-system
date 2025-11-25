@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Full-page container with animated gradient */
+.login-container {
+    @apply flex min-h-screen items-center justify-center relative overflow-hidden 
+           bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500;
+}
+
+/* Animated Gradient Background */
+.login-container::before {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.1));
+    animation: gradientMove 8s linear infinite alternate;
+    filter: blur(80px);
+    z-index: -1;
+}
+
+/* Gradient animation */
+@keyframes gradientMove {
+    0% { transform: translate(-50%, -50%); }
+    100% { transform: translate(50%, 50%); }
+}
+
+/* Glassmorphism Effect for Login Box */
+.login-box {
+    @apply bg-white/30 backdrop-blur-lg border border-white/30 shadow-2xl p-10 rounded-2xl text-gray-900;
+}
+
+/* Login Title */
+.login-title {
+    @apply text-3xl font-extrabold text-gray-900 mb-6 drop-shadow-lg;
+}
+
+/* Input Fields */
+.input-field {
+    @apply w-full bg-white/80 text-gray-800 p-3 rounded-lg border border-gray-300 
+           focus:border-blue-500 focus:ring-2 focus:ring-blue-400 placeholder-gray-600 transition-all;
+}
+
+/* Placeholder color */
+.input-field::placeholder {
+    @apply text-gray-600;
+}
+
+/* Login Button */
+.login-button {
+    @apply w-full bg-blue-600 text-white p-3 rounded-lg font-semibold shadow-lg transition duration-300;
+    transition: transform 0.3s ease-in-out;
+}
+
+.login-button:hover {
+    @apply bg-blue-700 shadow-xl;
+    transform: scale(1.05);
+}
+
+/* Social Login Buttons */
+.social-buttons {
+    @apply flex flex-col sm:flex-row items-center justify-center w-full gap-4 mt-6;
+}
+
+.social-button {
+    @apply flex items-center justify-center w-full px-4 py-3 border border-gray-300 rounded-lg shadow-md 
+           bg-white/80 text-gray-800 transition-all duration-300 backdrop-blur-md;
+}
+
+.social-button:hover {
+    @apply bg-white/90 shadow-lg transform scale-105;
+}
+
+/* Google & Facebook Icons */
+.social-icon {
+    @apply mr-3 text-lg text-gray-700;
+}
+
+/* Sign Up Link */
+.signup-text {
+    @apply text-center mt-4 text-gray-800;
+}
+
+.signup-link {
+    @apply text-blue-700 font-medium hover:underline transition-colors duration-300;
+}

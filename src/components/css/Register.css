@@ -1,0 +1,77 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  /* Full-page layout */
+  .register-container {
+    @apply flex h-screen;
+  }
+
+  /* Left image section */
+  .register-image {
+    @apply w-1/2 bg-cover bg-center rounded-l-3xl; /* Adjusted width and curve */
+    border-top-right-radius: 50px; /* Adding curve to the right side */
+    border-bottom-right-radius: 50px; 
+    height: 100%; /* Ensure image section fills the entire height */
+  }
+
+  /* Right form section */
+  .register-form-container {
+    @apply w-1/2 flex flex-col justify-center items-center p-12 bg-gray-100 rounded-r-3xl shadow-lg relative;
+    height: 100%; /* Full height */
+    width: 100%;
+  }
+
+  /* Title text - Move to the top left */
+  .register-title {
+    @apply text-2xl sm:text-3xl md:text-4xl font-bold text-gray-800 mb-6 absolute top-4 left-4;
+    font-family: 'Times New Roman', serif;
+  }
+
+  /* Input fields with rounded corners, full width, thick borders, and increased height */
+  .register-input {
+    @apply w-full p-4 border-4 border-gray-500 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-400 mb-4;
+    color: black; /* Text color inside input boxes */
+    font-weight: bold; /* Bold text inside textboxes */
+    height: 48px; /* Increased height */
+  }
+
+  /* Submit button with thick border and hover effect */
+  .register-button {
+    @apply w-full bg-blue-500 text-white py-3 rounded-md hover:bg-blue-600 transition duration-300 border-4 border-blue-500;
+    font-family: 'Times New Roman', serif;
+    height: 48px; /* Increased height for button */
+  }
+
+  /* Login link text */
+  .register-login-text {
+    @apply mt-4 text-gray-600;
+  }
+
+  .register-login-text a {
+    @apply text-blue-500 hover:underline font-medium;
+  }
+
+  /* Social media buttons with thick borders */
+  .social-buttons {
+    @apply flex mt-6 space-x-4;
+  }
+
+  .social-button {
+    @apply flex items-center px-4 py-2 border-4 border-gray-400 rounded-md hover:bg-gray-200 transition;
+  }
+
+  .social-icon {
+    @apply text-xl mr-2;
+  }
+
+  .social-button-google {
+    @apply text-red-500 border-red-500;
+  }
+
+  .social-button-facebook {
+    @apply text-blue-700 border-blue-700;
+  }
+}

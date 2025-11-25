@@ -1,0 +1,131 @@
+/* 🎨 Add Assignment - Modern & Responsive Design */
+
+/* 🔹 Main Container */
+.assignment-container {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #ffffff;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.12);
+    border-radius: 12px;
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+}
+
+/* 🔹 Title */
+.assignment-container h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* 🔹 Form */
+.assignment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 10px;
+}
+
+/* 🔹 Input & Textarea */
+.assignment-form input,
+.assignment-form textarea,
+.assignment-form select {
+    padding: 14px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    transition: border-color 0.3s ease-in-out;
+    width: 100%;
+}
+
+/* 🔹 Focus Effect */
+.assignment-form input:focus,
+.assignment-form textarea:focus,
+.assignment-form select:focus {
+    border-color: #28a745;
+    outline: none;
+    box-shadow: 0px 0px 8px rgba(40, 167, 69, 0.3);
+}
+
+/* 🔹 File Upload Section */
+.assignment-form .file-upload {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+    background: #f9f9f9;
+    cursor: pointer;
+    transition: border-color 0.3s ease-in-out, background 0.3s ease-in-out;
+}
+
+.assignment-form .file-upload:hover {
+    border-color: #28a745;
+    background: #f1fdf3;
+}
+
+/* 🔹 File Upload Label */
+.assignment-form .file-upload label {
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.assignment-form .file-upload input {
+    display: none;
+}
+
+/* 🔹 Submit Button */
+.assignment-form button {
+    padding: 14px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    background: #28a745;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background 0.3s ease-in-out, transform 0.2s ease-in-out;
+}
+
+/* 🔹 Button Hover Effect */
+.assignment-form button:hover {
+    background: #218838;
+    transform: scale(1.02);
+}
+
+/* 🔹 Disabled Button */
+.assignment-form button:disabled {
+    background: gray;
+    cursor: not-allowed;
+}
+
+/* 🔹 Error Message */
+.error-message {
+    color: red;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+/* 🔹 Responsive Design */
+@media (max-width: 768px) {
+    .assignment-container {
+        width: 90%;
+        padding: 25px;
+    }
+
+    .assignment-form input,
+    .assignment-form textarea,
+    .assignment-form select {
+        font-size: 15px;
+    }
+
+    .assignment-form button {
+        font-size: 16px;
+    }
+}

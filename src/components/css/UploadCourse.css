@@ -1,0 +1,86 @@
+/* 🎨 Upload Form - Stylish & User-Friendly */
+
+/* 🔹 Container */
+.upload-container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 25px;
+  text-align: center;
+  background: #f9f9f9;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* 🔹 Upload Form */
+.upload-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* 🔹 Input & Textarea Fields */
+.upload-form input,
+.upload-form textarea {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: border-color 0.3s ease-in-out;
+}
+
+/* 🔹 Focus Effect */
+.upload-form input:focus,
+.upload-form textarea:focus {
+  border-color: #28a745;
+  outline: none;
+  box-shadow: 0px 0px 5px rgba(40, 167, 69, 0.4);
+}
+
+/* 🔹 Upload Button */
+.upload-form button {
+  padding: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  background: #28a745;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background 0.3s ease-in-out;
+}
+
+/* 🔹 Button Hover Effect */
+.upload-form button:hover {
+  background: #218838;
+}
+
+/* 🔹 Disabled Button */
+.upload-form button:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+/* 🔹 Error Message */
+.error-message {
+  color: red;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* 🔹 Responsive Design */
+@media (max-width: 600px) {
+  .upload-container {
+      width: 90%;
+      padding: 20px;
+  }
+
+  .upload-form input,
+  .upload-form textarea {
+      font-size: 14px;
+  }
+
+  .upload-form button {
+      font-size: 16px;
+  }
+}

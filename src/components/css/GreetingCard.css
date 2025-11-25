@@ -1,0 +1,97 @@
+/* Fullscreen overlay with blur effect */
+.greeting-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.6); /* Darker overlay for better visibility */
+    backdrop-filter: blur(10px);
+    z-index: 9999;
+}
+
+/* Greeting Card - Enlarged & Modern */
+.greeting-card {
+    background: linear-gradient(to bottom, #ffffff, #f1f1f1); /* Smooth gradient */
+    width: 650px; /* Bigger card for clear text */
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0px 10px 35px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    animation: fadeIn 0.5s ease-in-out;
+    position: relative;
+}
+
+/* Close button */
+.greeting-close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 30px;
+    color: #666;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+.greeting-close:hover {
+    transform: scale(1.3);
+    color: #ff4d4d; /* Red close button on hover */
+}
+
+/* Profile Image - Rounded & Stylish */
+.greeting-card img {
+    width: 130px; /* Bigger image */
+    height: 130px;
+    border-radius: 50%; /* Circle shape */
+    border: 5px solid #4CAF50; /* Green border */
+    box-shadow: 0px 0px 15px rgba(76, 175, 80, 0.6); /* Glowing effect */
+    margin-bottom: 20px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.greeting-card img:hover {
+    transform: scale(1.1); /* Slightly enlarge on hover */
+}
+
+/* Name & Welcome Message */
+.greeting-card h1 {
+    font-size: 38px; /* Large & bold */
+    font-weight: bold;
+    color: #333; /* Darker text for visibility */
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+/* Role & Additional Message */
+.greeting-card h2 {
+    font-size: 24px;
+    color: #666;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+/* Subtext */
+.greeting-card p {
+    font-size: 22px;
+    color: #444; /* Darker text */
+    font-weight: 400;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Animated entrance */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

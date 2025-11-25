@@ -1,0 +1,24 @@
+/* Light Mode */
+body {
+    background-color: #ffffff;
+    color: #000000;
+    transition: background 0.3s, color 0.3s;
+  }
+  
+  /* Dark Mode */
+  body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+  }
+  
+  .dark-mode .settings-container {
+    background: #1e1e1e;
+    color: white;
+  }
+  
+  .dark-mode button {
+    background: #333;
+    color: white;
+    border: 1px solid white;
+  }
+  

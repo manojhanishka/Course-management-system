@@ -1,0 +1,129 @@
+/* 🎨 Course File Upload - Stylish and Structured */
+
+/* 🔹 Main Upload Container */
+.upload-course-files {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    transition: all 0.3s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* 🔹 Section Title */
+.upload-course-files h2 {
+    text-align: center;
+    color: #2b6cb0;
+    font-size: 24px;
+    border-bottom: 3px solid #2b6cb0;
+    padding-bottom: 8px;
+}
+
+/* 📤 Upload Section */
+.upload-section {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* 🔹 Input Fields */
+.upload-section input[type="text"],
+.upload-section input[type="file"] {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    width: 100%;
+}
+
+/* 📂 File List */
+.file-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0;
+    list-style: none;
+}
+
+/* 🔹 Individual File Item */
+.file-list li {
+    background: #f1f1f1;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.3s ease-in-out;
+}
+
+/* 🔹 File Links */
+.file-list a {
+    text-decoration: none;
+    color: #2b6cb0;
+    font-weight: bold;
+}
+
+.file-list li:hover {
+    background: #e2e6ea;
+}
+
+/* 🚀 Upload Button */
+.upload-btn {
+    background: #28a745;
+    color: white;
+    padding: 12px 16px;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.upload-btn:hover {
+    background: #218838;
+}
+
+/* 🗑️ Delete Button */
+.delete-btn {
+    background: #dc3545;
+    color: white;
+    padding: 8px 12px;
+    font-size: 12px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #c82333;
+}
+
+/* 🔹 Responsive Design */
+@media (max-width: 768px) {
+    .upload-course-files {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .upload-section {
+        flex-direction: column;
+    }
+
+    .file-list li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
